@@ -4,6 +4,8 @@
 
 I am a technical leader and builder with over a decade of experience at **Amazon Web Services (AWS)** and in the defense sector. I specialize in the design and operation of security-critical, regulated infrastructure at massive scale.
 
+[Official Website & Engineering Blog](https://www.jacobmarks.com)
+
 ## 🚀 Engineering Leadership & Architecture
 
 While I lead multi-team organizations, I remain a technical driver focused on system design, platform architecture, and ownership models that scale.
