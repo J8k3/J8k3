@@ -1,50 +1,78 @@
 # Jacob Marks
 
-**Senior Software Engineering Leader | Platform Architecture | Regulated Systems**
+**Senior Engineering Leader | Payment Cryptography | Distributed Systems | ex-AWS**
 
-I am a technical leader and builder with over a decade of experience at **Amazon Web Services (AWS)** and in the defense sector. I specialize in the design and operation of security-critical, regulated infrastructure at massive scale.
+I build and scale security-critical, regulated infrastructure where correctness, compliance, and availability are non-negotiable. Most recently I led the architecture and launch of **AWS Payment Cryptography** — a globally deployed, hardware-backed cryptographic service — taking it from ambiguous customer input to production under strict PCI and regulatory constraints.
 
-[Official Website & Engineering Blog](https://www.jacobmarks.com)
+I operate at the boundary between deep technical design and durable execution: defining systems, authoring threat models, governing hardware and software designs, and building the operational practices that hold up over time. I stay hands-on in critical paths and set technical direction that scales beyond my direct involvement.
 
-## 🚀 Engineering Leadership & Architecture
+Currently targeting **Director of Engineering, VP Engineering, or senior IC roles** in fintech, payments, and security-critical infrastructure.
 
-While I lead multi-team organizations, I remain a technical driver focused on system design, platform architecture, and ownership models that scale.
+📄 [Blog & Website](https://www.jacobmarks.com) · 💼 [LinkedIn](https://www.linkedin.com/in/jacobmarks)
 
-### **AWS Payment Cryptography (2020–2026)**
+---
 
-I led the engineering efforts to build a cloud-native cryptography-as-a-service platform from the ground up:
+## 🔧 Active Project: CyberChef Payments
 
-* **Core Architecture:** Led the definition and launch of a first-of-its-kind, globally deployed, hardware-backed payment cryptographic service.
-* **Security & Compliance:** Authored foundational threat models and designed reusable secure rack-level infrastructure that established the PCI-compliant baseline for multiple HSM-backed services.
-* **Systems Design:** Defined and governed control-plane and data-plane designs to ensure system coherence and operational security posture.
-* **Operational Optimization:** Spearheaded fleet-health monitoring that improved HSM capacity efficiency from 90% to 95%.
+**[J8k3/CyberChef](https://github.com/J8k3/CyberChef)** — *AI-assisted development*
 
-### **EC2 Core Platform (2018–2020)**
+A fork of GCHQ's CyberChef extended with structured payment cryptography tooling for engineering, debugging, and interoperability work in regulated payment environments.
 
-- **Service Ownership:** Owned core EC2 networking and telemetry platforms including VPC Flow Logs, PrivateLink control plane, Gateway Endpoint control and route distribution systems, and Aardvark, EC2’s large-scale network telemetry pipeline.
-- **Massive Data Infrastructure:** Led systems processing hundreds of petabytes of network transfer telemetry, powering customer visibility, network transfer billing, and internal security audit workflows.
-- **Blast Radius Reduction:** Drove architectural separation of telemetry and billing dependencies, enabling independent service evolution and reducing operational risk.
+If you've done engineering, debugging, or interoperability work in payments, you know how much time goes into testing payment schemes and data structures. Often you don't need a live HSM — you just need to inspect, parse, validate, or construct a structure and see what's going on. That's the gap this fills.
 
-## 🛠️ Technical Expertise
+**Current capabilities:**
+- TR-31 key block parsing and encoding
+- Key metadata inspection and structural validation
+- Deterministic, test-vector-driven transformations for offline analysis
 
-* **Primary Language:** C# / .NET Core
-* **Regulated Infrastructure:** PCI-DSS Compliance, HSM-backed systems, and NIST/DoD Cloud Accreditation (ATO).
-* **Specialized Design:** Threat Modeling, Payment Cryptography, Secure Key Management, and EC2 Networking.
+**Roadmap:** TR-31 decryption (with provided KBPKs), DUKPT (3DES/AES) derivation helpers, PIN block parsing, payment-specific MAC and KCV utilities
 
-## 🔄 GitHub Account Transition
+🌐 [Live hosted demo](https://www.jacobmarks.com) · All operations are explicit, inspectable, and composable — fully client-side, nothing leaves your browser.
 
-Due to a legacy account recovery issue, my original profile was renamed by GitHub:
+---
 
-* **Current Account:** [@J8k3](https://github.com/J8k3) (Active)
-* **Legacy Account:** [@J8K3-zz](https://github.com/J8K3-zz) (Historical Contributions)
+## 🏗️ Engineering Background
 
-## 🏗️ Historical Projects (Legacy/Booz Allen Era)
+### AWS Payment Cryptography (2021–2026)
+Led the definition, architecture, and launch of a globally deployed, hardware-backed cryptography-as-a-service platform — a first of its kind in the cloud.
 
-* **[aws-ms-deploy-assistant](https://github.com/awslabs/aws-ms-deploy-assistant):** An AWS Labs project where my legacy profile ([@J8K3-zz](https://github.com/J8K3-zz)) is a primary contributor.
-* **[speventreceiverman](https://github.com/J8k3/speventreceiverman):** Legacy C# utility for event receiver management.
-* **[awssescredgen](https://github.com/J8k3/awssescredgen):** Legacy C# tooling for AWS SES credential generation.
+- Authored the foundational threat model and security posture from early customer input through launch and steady-state
+- Defined and governed control-plane, data-plane, and hardware designs — maintaining system coherence through technical review
+- Established operational and observability practices focused on customer impact and failure modes
+- Introduced daily HSM fleet health evaluation, reducing unsellable capacity from ~10% toward ~5%
+- Established hardware-backed design patterns later reused across related cryptographic services
 
-## 📫 Connect with Me
+### EC2 Core Platform (2018–2021)
+Owned core EC2 platform services and led architectural improvements at massive scale.
 
-* **LinkedIn:** [linkedin.com/in/jacobmarks](https://www.linkedin.com/in/jacobmarks)
-* **Website:** [jacobmarks.com](http://www.jacobmarks.com)
+- Led architectural separation of telemetry and billing systems supporting hundreds of petabytes of customer data
+- Owned platform-level reliability and cost tradeoffs across core EC2 infrastructure during periods of rapid scale
+
+### Defense & National Security (Booz Allen Hamilton, 2008–2016)
+Progressed from hands-on engineer into technical and program leadership on systems operating under security and compliance constraints.
+
+---
+
+## 🛠️ Technical Depth
+
+- **Languages:** C# / .NET (primary), Rust, JavaScript
+- **Domains:** Payment cryptography, HSM/PCI compliance, distributed systems, key management, cloud infrastructure
+- **Security:** Threat modeling, PCI-DSS, NIST/DoD ATO, hardware security modules
+- **Leadership:** Multi-team engineering orgs, technical direction, engineering management
+
+---
+
+## 📁 Other Projects
+
+- **[aws-ms-deploy-assistant](https://github.com/awslabs/aws-ms-deploy-assistant)** — AWS Labs project (contributions under legacy account [@J8K3-zz](https://github.com/J8K3-zz))
+- **[document-sorter](https://github.com/J8k3/document-sorter)** — Document classification tool, original and AI-assisted iterations
+- **[speventreceiverman](https://github.com/J8k3/speventreceiverman)** — C# utility for SharePoint event receiver management
+
+> **Note on GitHub accounts:** Due to a legacy account recovery issue, my original profile was renamed by GitHub. Current active account: [@J8k3](https://github.com/J8k3). Historical contributions: [@J8K3-zz](https://github.com/J8K3-zz).
+
+---
+
+## 📫 Connect
+
+- **LinkedIn:** [linkedin.com/in/jacobmarks](https://www.linkedin.com/in/jacobmarks)
+- **Blog:** [jacobmarks.com](https://www.jacobmarks.com)
