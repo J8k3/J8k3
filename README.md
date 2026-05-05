@@ -65,8 +65,10 @@ Progressed from hands-on engineer into technical and program leadership on syste
 ## 📁 Other Projects
 
 - **[aws-ms-deploy-assistant](https://github.com/awslabs/aws-ms-deploy-assistant)** — AWS Labs project (contributions under legacy account [@J8K3-zz](https://github.com/J8K3-zz))
-- **[document-sorter](https://github.com/J8k3/document-sorter)** — Document classification tool, original and AI-assisted iterations
-- **[speventreceiverman](https://github.com/J8k3/speventreceiverman)** — C# utility for SharePoint event receiver management
+- **[LightningPDF](https://github.com/J8k3/LightningPDF)** — Fast-loading PDF viewer with merge, rotate, and reorder features; built for speed when reviewing large document volumes (C#)
+- **[document-sorter](https://github.com/J8k3/document-sorter)** — PDF document classifier that automatically organizes scanned documents into folders based on keyword matching rules (C#)
+- **[awssescredgen](https://github.com/J8k3/awssescredgen)** — CLI tooling for AWS SES credential generation (C#)
+- **[speventreceiverman](https://github.com/J8k3/speventreceiverman)** — Utility for SharePoint event receiver management (C#)
 
 > **Note on GitHub accounts:** Due to a legacy account recovery issue, my original profile was renamed by GitHub. Current active account: [@J8k3](https://github.com/J8k3). Historical contributions: [@J8K3-zz](https://github.com/J8K3-zz).
 
