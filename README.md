@@ -15,18 +15,15 @@ Currently targeting **Director of Engineering, VP Engineering, or senior IC role
 ## 🔧 Active Projects
 
 ### CyberChef Payments
-**[J8k3/CyberChef](https://github.com/J8k3/CyberChef)**, *AI-assisted development*
+**[J8k3/CyberChef](https://github.com/J8k3/CyberChef)** · **[J8k3/CyberChef-Payments](https://github.com/J8k3/CyberChef-Payments)**, *AI-assisted development*
 
-A fork of GCHQ's CyberChef extended with structured payment cryptography tooling for engineering, debugging, and interoperability work in regulated payment environments.
+A fork of GCHQ's CyberChef extended with payment cryptography tooling for engineering, debugging, interoperability testing, and standards exploration. If you've done this work in payments you know the time it takes to test schemes and data structures without a live HSM. That's the gap this fills.
 
-If you've done engineering, debugging, or interoperability work in payments, you know how much time goes into testing payment schemes and data structures. Often you don't need a live HSM. You just need to inspect, parse, validate, or construct a structure and see what's going on. That's the gap this fills.
+**[J8k3/CyberChef](https://github.com/J8k3/CyberChef)** — the implementation fork. Operations cover EMV (ARQC/ARPC, issuer scripts, MAC), PIN (blocks, DUKPT TDES/AES, IBM 3624, Visa PVV), MAC, card validation, key management (TR-31, TR-34, ECDH, KCV), and HSM command parsing (Thales payShield, Futurex). All operations are explicit, inspectable, and composable. Fully client-side, nothing leaves your browser.
 
-**Current capabilities:**
-- TR-31 key block parsing and encoding
-- Key metadata inspection and structural validation
-- Deterministic, test-vector-driven transformations for offline analysis
+**[J8k3/CyberChef-Payments](https://github.com/J8k3/CyberChef-Payments)** — workflow catalog with recipe links, screenshots, chaining patterns, and validation status across all operations.
 
-🌐 [Live hosted demo](https://www.jacobmarks.com). All operations are explicit, inspectable, and composable. Fully client-side, nothing leaves your browser.
+🌐 [Live demo: cyberchef.jacobmarks.com](https://cyberchef.jacobmarks.com)
 
 ### AWS Payment Cryptography HSM Proxy
 **[J8k3/aws-payment-cryptography-hsm-proxy](https://github.com/J8k3/aws-payment-cryptography-hsm-proxy)**, *AI-assisted development*
