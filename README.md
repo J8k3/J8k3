@@ -28,7 +28,7 @@ A fork of GCHQ's CyberChef extended with payment cryptography tooling for engine
 ### AWS Payment Cryptography HSM Proxy
 **[J8k3/aws-payment-cryptography-hsm-proxy](https://github.com/J8k3/aws-payment-cryptography-hsm-proxy)**, *AI-assisted development*
 
-A local proxy that exposes AWS Payment Cryptography through a traditional HSM-style interface, letting existing payment tooling, test harnesses, and integrations work against APC without rewriting against the AWS SDK. Useful for migration work and interoperability testing from environments that already speak HSM idioms.
+A local proxy that speaks the wire protocols of physical payment HSMs (Thales payShield, Futurex Excrypt) and maps them onto AWS Payment Cryptography, so existing payment applications, test harnesses, and integrations keep working without rewriting against the AWS SDK. The goal is portability rather than one-way migration: your application talks to a stable HSM-style interface while the platform behind it can change, creating interoperability across payment HSM platforms instead of locking you to any single one.
 
 ### AWS Payment Cryptography MCP
 **[J8k3/aws-payment-cryptography-mcp](https://github.com/J8k3/aws-payment-cryptography-mcp)**, *AI-assisted development*
